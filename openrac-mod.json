@@ -1,0 +1,21 @@
+{
+  "format": 2,
+  "id": "rac2-masb",
+  "name": "MASB (Megacorp Against Senseless Brutality)",
+  "version": "1.0.0",
+  "author": "Slim Cognito",
+  "description": "Slaying Space Tourists on Todano and the cut security finally shows up: at the last warning, MASB appear to give you a swift death.",
+  "license": "MIT",
+  "type": "native",
+  "api": "1.27",
+  "games": { "rac2": ["ntsc", "ntsc2", "pal"] },
+  "plugin": {
+    "windows-x86_64": "lib/windows-x86_64/masb.dll",
+    "linux-x86_64": "lib/linux-x86_64/masb.so"
+  },
+  "multiplayer": "solo",
+  "hooks": ["rac2.level.load"],
+  "settings": [
+    { "key": "punishment_mode", "name": "Punishment Mode", "type": "bool", "default": false }
+  ]
+}
